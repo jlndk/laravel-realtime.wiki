@@ -1,5 +1,6 @@
-Add event mappings to app/Providers/RealtimeEventServiceProvider.php
+Add event mappings to `app/Providers/RealtimeEventServiceProvider.php`
 
+``` php
 /**
  * The event listener mappings for the application.
  *
@@ -10,13 +11,19 @@ protected $listen = [
         'App\Events\TestEvent'
     ]
 ];
+```
+
 Then start the realtime server with artisan
 
+``` bash
 $ php artisan realtime:start
+```
+
 Now you can connect to the server, as you would with any other WAMPv2 router.
 
 An example with autobahn.js, could be
 
+``` js
 var autobahn = require('autobahn');
 
 var connection = new autobahn.Connection({
@@ -41,4 +48,6 @@ connection.onopen = function(session) {
 };
 
 connection.open();
+```
+
 More examples will be added later.
