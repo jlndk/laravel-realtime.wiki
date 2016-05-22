@@ -7,7 +7,15 @@ Add event mappings to `app/Providers/RealtimeEventServiceProvider.php`
  * @var array
  */
 protected $listen = [
+    /**
+     * This is the wamp event name
+     * that the server listens for
+     */
     'com.myapp.hello' => [
+        /**
+         * This is the laravel event(s)
+         * that gets fired
+         */
         'App\Events\TestEvent'
     ]
 ];
