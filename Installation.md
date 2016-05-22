@@ -1,5 +1,5 @@
 
-First add this package via composer:
+First add the package via composer:
 
 ``` bash
 $ composer require jlndk/laravel-realtime
